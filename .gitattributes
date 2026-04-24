@@ -1,3 +1,5 @@
 go/bin/httpx filter=lfs diff=lfs merge=lfs -text
 .BurpSuite/* filter=lfs diff=lfs merge=lfs -text
 .BurpSuite/burpbrowser/146.0.7680.177/chrome filter=lfs diff=lfs merge=lfs -text
+*.iso filter=lfs diff=lfs merge=lfs -text
+*.tar.gz filter=lfs diff=lfs merge=lfs -text
