@@ -1,0 +1,6 @@
+./crf.go
+./feature.go
+./forward_backward.go
+./model.go
+./trainer.go
+./viterbi.go

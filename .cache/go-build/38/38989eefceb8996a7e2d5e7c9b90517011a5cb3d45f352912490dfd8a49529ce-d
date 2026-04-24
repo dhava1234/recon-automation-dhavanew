@@ -1,0 +1,16 @@
+./asm_amd64.go
+./decode.go
+./decode_amd64.go
+./dict.go
+./encode.go
+./encode_amd64.go
+./encode_l1.go
+./encode_l2.go
+./encode_l3.go
+./index.go
+./lz4convert.go
+./minlz.go
+./reader.go
+./unsafe_enabled.go
+./writer.go
+./asm_amd64.s
